@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #da291c;
+  color: black;
+}
+
+body.dark-mode {
+  background: black;
+  color: white;
+}
+
+body.dark-mode a {
+  color: white;
+}
+
+body.dark-mode button {
+  background: #333;
+  color: white;
+}
+
+.players, .coaches {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.players img, .coaches img {
+  width: 280px;
+  max-width: 90vw;
+  height: 350px;
+  object-fit: cover;
+}
+
+a {
+  color: black;
+}
